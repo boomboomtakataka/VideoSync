@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/vs_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="VideoSync"
+            android:textColor="@color/vs_text"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/roomCode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="Код комнаты: —"
+            android:textColor="@color/vs_text_secondary"
+            android:textSize="15sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@color/vs_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Выберите фильм"
+                android:textColor="@color/vs_text"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/selectedMovie"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="Фильм ещё не выбран"
+                android:textColor="@color/vs_text_secondary"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/movieDragon"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="@color/vs_accent"
+                android:text="🐉  Как приручить дракона 2"
+                android:textAllCaps="false"
+                android:textColor="@color/vs_button_text"
+                android:textSize="15sp" />
+
+            <Button
+                android:id="@+id/movieDespicable"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="8dp"
+                android:backgroundTint="@color/vs_accent"
+                android:text="💛  Гадкий я"
+                android:textAllCaps="false"
+                android:textColor="@color/vs_button_text"
+                android:textSize="15sp" />
+
+            <Button
+                android:id="@+id/movieRatatouille"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="8dp"
+                android:backgroundTint="@color/vs_accent"
+                android:text="🍳  Рататуй"
+                android:textAllCaps="false"
+                android:textColor="@color/vs_button_text"
+                android:textSize="15sp" />
+
+        </LinearLayout>
+
+        <androidx.media3.ui.PlayerView
+            android:id="@+id/playerView"
+            android:layout_width="match_parent"
+            android:layout_height="230dp"
+            android:layout_marginTop="18dp"
+            android:background="#000000"
+            app:resize_mode="fit"
+            app:use_controller="true" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Управление"
+            android:textColor="@color/vs_text"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/backButton"
+                android:layout_width="60dp"
+                android:layout_height="52dp"
+                android:backgroundTint="@color/vs_accent"
+                android:text="⏮"
+                android:textColor="@color/vs_button_text"
+                android:textSize="20sp" />
+
+            <Button
+                android:id="@+id/playButton"
+                android:layout_width="60dp"
+                android:layout_height="52dp"
+                android:layout_marginStart="8dp"
+                android:backgroundTint="@color/vs_accent"
+                android:text="▶"
+                android:textColor="@color/vs_button_text"
+                android:textSize="20sp" />
+
+            <Button
+                android:id="@+id/nextButton"
+                android:layout_width="60dp"
+                android:layout_height="52dp"
+                android:layout_marginStart="8dp"
+                android:backgroundTint="@color/vs_accent"
+                android:text="⏭"
+                android:textColor="@color/vs_button_text"
+                android:textSize="20sp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Быстрая реакция"
+            android:textColor="@color/vs_text"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/reactionWow"
+                android:layout_width="58dp"
+                android:layout_height="58dp"
+                android:backgroundTint="@color/vs_card_light"
+                android:minWidth="0dp"
+                android:minHeight="0dp"
+                android:padding="0dp"
+                android:text="😮"
+                android:textSize="26sp" />
+
+            <Button
+                android:id="@+id/reactionLaugh"
+                android:layout_width="58dp"
+                android:layout_height="58dp"
+                android:layout_marginStart="8dp"
+                android:backgroundTint="@color/vs_card_light"
+                android:minWidth="0dp"
+                android:minHeight="0dp"
+                android:padding="0dp"
+                android:text="😂"
+                android:textSize="26sp" />
+
+            <Button
+                android:id="@+id/reactionCry"
+                android:layout_width="58dp"
+                android:layout_height="58dp"
+                android:layout_marginStart="8dp"
+                android:backgroundTint="@color/vs_card_light"
+                android:minWidth="0dp"
+                android:minHeight="0dp"
+                android:padding="0dp"
+                android:text="😭"
+                android:textSize="26sp" />
+
+            <Button
+                android:id="@+id/reactionLove"
+                android:layout_width="58dp"
+                android:layout_height="58dp"
+                android:layout_marginStart="8dp"
+                android:backgroundTint="@color/vs_card_light"
+                android:minWidth="0dp"
+                android:minHeight="0dp"
+                android:padding="0dp"
+                android:text="❤️"
+                android:textSize="26sp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/currentReaction"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="—"
+            android:textColor="@color/vs_text"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/leaveRoomButton"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="10dp"
+            android:backgroundTint="@color/vs_card_light"
+            android:text="Выйти из комнаты"
+            android:textAllCaps="false"
+            android:textColor="@color/vs_text"
+            android:textSize="15sp" />
+
+    </LinearLayout>
+
+</ScrollView>

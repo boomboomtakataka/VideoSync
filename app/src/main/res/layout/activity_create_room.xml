@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <TextView
+
+        android:id="@+id/titleCreate"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        android:text="Создание комнаты"
+
+        android:textSize="28sp"
+
+        android:textStyle="bold"/>
+
+    <TextView
+
+        android:id="@+id/roomCode"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        android:text="Код комнаты"
+
+        android:textSize="22sp"
+
+        android:layout_marginTop="40dp"/>
+
+    <Button
+
+        android:id="@+id/startButton"
+
+        android:layout_width="match_parent"
+
+        android:layout_height="wrap_content"
+
+        android:text="Начать просмотр"
+
+        android:backgroundTint="@color/vs_accent"
+
+        android:textColor="@color/vs_button_text"
+
+        android:textAllCaps="false"
+
+        android:layout_marginTop="40dp"/>
+
+</LinearLayout>

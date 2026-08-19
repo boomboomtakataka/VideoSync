@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vs_background">#101010</color>
+    <color name="vs_card">#1D1D1D</color>
+    <color name="vs_card_light">#272727</color>
+    <color name="vs_accent">#E8A87C</color>
+    <color name="vs_accent_dark">#C9825A</color>
+    <color name="vs_text">#FFFFFF</color>
+    <color name="vs_text_secondary">#BDBDBD</color>
+    <color name="vs_text_muted">#777777</color>
+    <color name="vs_button_text">#101010</color>
+</resources>
